@@ -1,0 +1,58 @@
+{
+    "KN001": {
+        "title": "Titanik (O'zgartirilgan nom)",
+        "year": "1997",
+        "genre": "Drama, Romantika",
+        "description": "Kemada sodir bo'lgan sevgi va fojia haqida",
+        "file_id": null,
+        "file_url": null
+    },
+    "KN002": {
+        "title": "Avatar (Yangi versiya nom)",
+        "year": "2009",
+        "genre": "Fantastika, Sarguzasht",
+        "description": "Pandora sayyorasidagi hayot haqida",
+        "file_id": null,
+        "file_url": null
+    },
+    "KN": {
+        "title": "Taksi 1 — Qayta nomlangan",
+        "year": "2009",
+        "genre": "Komediya",
+        "description": "Marsel palitsiyasi xangomalari",
+        "file_id": "BAACAgQAAxkBAAMsaPe2xnmCTth49T8ZJIxgsIwNerEAAi4JAAJSWnhRoXAevbMgOV82BA",
+        "file_url": null
+    },
+    "KN003": {
+        "title": "Dengiz Ahlisi — Multfilm (Yangi nom)",
+        "year": "2004",
+        "genre": "Multfilm",
+        "description": "Tili: O'zbek tilida tarjima qilingan",
+        "file_id": "BAACAgEAAxkBAAMOaPmnQj-hQx4cX4Ic_ZfIDPCvXcMAAhEPAALEwvFGAjb-D2BXZrc2BA",
+        "file_url": null
+    },
+    "KN004": {
+        "title": "Bazz — Yorqin Yulduz (Qayta nom berilgan)",
+        "year": "2005",
+        "genre": "Multfilm",
+        "description": "Kosmik sarguzashtlar haqida multfilm",
+        "file_id": "BAACAgQAAxkBAAMIaPmo-mYi2XN6AUO0dwnsRFasstkAAk8NAAIIaUlQDVU4_ktVyrc2BA",
+        "file_url": null
+    },
+    "KN005": {
+        "title": "Yengilmas Gvardiya — Yangi nom",
+        "year": "2017",
+        "genre": "Jangari",
+        "description": "O'zbek tiliga dublyaj qilingan jangari film",
+        "file_id": "BAACAgEAAxkBAAMVaPmqBChl82DzMnTXdkoSBzUguWEAAsIAA1b-gERvy1RWU7FVJjYE",
+        "file_url": null
+    },
+    "KN006": {
+        "title": "Jinoyatchi, Politsiyachi va Iblis (Yangilangan)",
+        "year": "2020",
+        "genre": "Jangari",
+        "description": "Janubiy Koreya trillerni o'zbek tilida",
+        "file_id": "BAACAgIAAxkBAAMeaPmqV0xt7lLC5kUUiYAoPmh9YhwAAldKAAJtJ2lLe0xHzTJBbyE2BA",
+        "file_url": null
+    }
+}
